@@ -1,76 +1,151 @@
-# 🧹 KCLD – Professional Cleaning Services 
 
-**Website:** https://kcld.com.au
+<div align="left">
 
----
+  <h1>KCLD – Cleaning Service</h1>
 
-## 📌 Project Overview
+  <p>
+    <a href="https://kcld.com.au" target="_blank">🌐 Visit Website</a>
+  </p>
 
-**KCLD** is a professional cleaning services website built using **WordPress and Elementor**, designed to showcase residential and commercial cleaning solutions in a clear, trustworthy, and conversion-focused manner.
+  <img src="https://img.shields.io/badge/Platform-WordPress-blue?style=flat-square" alt="Platform">
+  <img src="https://img.shields.io/badge/Page%20Builder-Elementor-purple?style=flat-square" alt="Page Builder">
+  <img src="https://img.shields.io/badge/Type-Cleaning%20Service-green?style=flat-square" alt="Project Type">
 
-The goal of the project was to create a modern, easy-to-manage website that highlights services, builds customer trust, and encourages enquiries through a clean and approachable user experience.
+  <p><strong>Platform:</strong> WordPress</p>
+  <p><strong>Page Builder:</strong> Elementor</p>
 
----
+</div>
 
-## 🚀 Key Features & Custom Development
+<hr>
 
-### 🏠 Cleaning Services Presentation
-- Clear display of residential and commercial cleaning services  
-- Well-structured service sections for easy understanding  
-- Content focused on reliability, quality, and professionalism  
+<h2>📌 Project Summary</h2>
 
-### 📩 Lead Generation & Enquiry Flow
-- Elementor-based enquiry and contact forms  
-- Clear call-to-action placement across key pages  
-- Conversion-focused layout to encourage customer enquiries  
+<p>
+  This is a professionally designed, WordPress and Elementor based website for a cleaning service provider, which effectively portrays both domestic and business cleaning services.
+</p>
 
-### 🎨 Custom UI & Elementor Design
-- Custom-designed pages using Elementor  
-- Clean, professional, and service-oriented layout  
-- Consistent typography and spacing for better readability  
+<p>
+  It was wished for this site to be contemporary, and easy to edit. It was also required to both inform and instil confidence in customers and to promote customer enquires.
+</p>
 
-### 📱 Responsive & Performance-Optimised
-- Fully responsive across desktop, tablet, and mobile devices  
-- Optimised images and assets for fast load times  
-- Smooth navigation for an improved user experience  
+<hr>
 
----
+<h2>⚙️ Features & Bespoke Development</h2>
 
-## 🏢 Business & Brand Context
+<h3>🧹 Cleaning Services</h3>
 
-KCLD provides **professional cleaning services** with a strong focus on **quality, reliability, and customer satisfaction**.  
-The website was designed to reflect trust, simplicity, and professionalism—key values in the cleaning services industry.
+<p>
+  The website has a good structure and effectively presents the range of domestic and business cleaning services.
+</p>
 
-The platform supports:
-- Residential cleaning services  
-- Commercial and office cleaning  
-- Service enquiries and customer contact  
-- Local business visibility  
+<ul>
+  <li>The information included relates to quality, confidence and professionalism.</li>
+</ul>
 
----
+<h3>📩 Lead Generation & Contact</h3>
 
-## 🧰 Technical Stack
+<ul>
+  <li>Contact and enquiry forms have been created using Elementor.</li>
+  <li>Call to action buttons are clearly positioned on relevant pages.</li>
+  <li>An optimised structure to further prompt customers to enquire about services.</li>
+</ul>
 
-- **Platform:** WordPress  
-- **Page Builder:** Elementor  
-- **Frontend:** HTML, CSS  
-- **Forms:** Elementor Forms  
-- **Performance:** Optimised for speed and mobile usability  
+<h3>🎨 Design (Bespoke + Elementor)</h3>
 
----
+<ul>
+  <li>Pages have been bespoke designed and developed utilising Elementor.</li>
+  <li>The design is both professional and service orientated.</li>
+  <li>Font and inter-spacing have been standardised to improve legibility.</li>
+</ul>
 
-## 🎯 Outcome
+<h3>📱 Responsive & Optimised</h3>
 
-The final result is a clean and professional WordPress website that:
+<ul>
+  <li>Suitable for viewing on desktop, tablet and mobile.</li>
+  <li>Images and other media are optimised to ensure quick download speeds.</li>
+  <li>Easy to navigate.</li>
+</ul>
 
-- Clearly communicates cleaning services  
-- Builds trust with potential customers  
-- Supports enquiry-driven business growth  
-- Is easy for the client to manage and update  
-- Provides a scalable foundation for future service expansion  
+<hr>
 
----
+<h2>🏢 Business & Brand Background</h2>
 
-👤 **Author**  
-Developed by **TechGiantInfo Private Limited**  
-For portfolio and demonstration purposes.
+<p>
+  KCLD is a quality led, cleaning business which places particular importance on customer satisfaction.
+</p>
+
+<p>
+  Confidence, ease of use and professionalism were therefore central to the websites’ design, and are all highly relevant to the cleaning industry.
+</p>
+
+<p>The website facilitates:</p>
+
+<ul>
+  <li>Domestic cleaning</li>
+  <li>Business and office cleaning</li>
+  <li>Enquiry for, and contact with, services</li>
+  <li>Promotion of local business</li>
+</ul>
+
+<hr>
+
+<h2>🛠️ Tools & Technology</h2>
+
+<table>
+  <tr>
+    <th>Technology</th>
+    <th>Details</th>
+  </tr>
+  <tr>
+    <td>Platform</td>
+    <td>WordPress</td>
+  </tr>
+  <tr>
+    <td>Page builder</td>
+    <td>Elementor</td>
+  </tr>
+  <tr>
+    <td>HTML & CSS</td>
+    <td>for frontend</td>
+  </tr>
+  <tr>
+    <td>Elementor Forms</td>
+    <td>for forms</td>
+  </tr>
+  <tr>
+    <td>Speed & mobile friendliness</td>
+    <td>optimised</td>
+  </tr>
+</table>
+
+<hr>
+
+<h2>🚀 Project Outcome</h2>
+
+<p>The resulting WordPress site is:</p>
+
+<ul>
+  <li>Informative regarding services offered</li>
+  <li>Confident building</li>
+  <li>Facilitates Lead Generation for business development</li>
+  <li>Simple to edit</li>
+  <li>Extensible for future service development.</li>
+</ul>
+
+<hr>
+
+<h2>👨‍💻 Author</h2>
+
+<p><strong>TechGiantInfo Private Limited</strong></p>
+
+<p>
+  <em>Note: For portfolio and exemplar purposes only.</em>
+</p>
+
+<div align="left">
+
+  <hr>
+
+  <a href="https://kcld.com.au" target="_blank">🌐 Visit KCLD Website</a>
+
+</div>
